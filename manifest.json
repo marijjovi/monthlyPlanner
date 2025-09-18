@@ -1,0 +1,20 @@
+{
+    "manifest_version": 1,
+    "name": "Life Planner (To-Do)",
+    "version": "1.0",
+  
+    "description": "To-do list that opperates on a monthly level.  ",
+  
+    "icons": {
+      "48": "downloaded_image.jpeg"
+    },
+  
+    "content_scripts": [
+      {
+        "matches": ["*://*.mozilla.org/*"],
+        "js": ["planner.js"],
+        "html": ["planner.html"],
+        "css": ["planner.css"]
+      }
+    ]
+  }
